@@ -1,0 +1,21 @@
+trial_id,pair_id,session_id,artifact_id,device_id,phase,recorded_at_utc,total_pss_kib,total_rss_kib,status,source_id,notes
+s20fe-memory-01-menu,s20fe-pair-01,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,menu,,265749,457315,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-02-menu,s20fe-pair-02,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,menu,,264888,454391,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-03-menu,s20fe-pair-03,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,menu,,263713,452493,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-04-menu,s20fe-pair-04,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,menu,,282735,469941,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-05-menu,s20fe-pair-05,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,menu,,263742,451457,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-01-ai_gameplay,s20fe-pair-01,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,ai_gameplay,,273150,468443,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-02-ai_gameplay,s20fe-pair-02,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,ai_gameplay,,276232,469487,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-03-ai_gameplay,s20fe-pair-03,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,ai_gameplay,,279368,471901,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-04-ai_gameplay,s20fe-pair-04,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,ai_gameplay,,289616,480673,ok,ZEN-01,Page 1. Repeated memory series.
+s20fe-memory-05-ai_gameplay,s20fe-pair-05,s20fe-memory,ck-2.8.4-26-s20fe,s20fe,ai_gameplay,,292265,483833,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-01-menu,y03-pair-01,y03-memory,ck-2.8.4-26-y03,y03,menu,,299554,400372,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-02-menu,y03-pair-02,y03-memory,ck-2.8.4-26-y03,y03,menu,,298649,397844,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-03-menu,y03-pair-03,y03-memory,ck-2.8.4-26-y03,y03,menu,,306304,400488,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-04-menu,y03-pair-04,y03-memory,ck-2.8.4-26-y03,y03,menu,,305237,403204,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-05-menu,y03-pair-05,y03-memory,ck-2.8.4-26-y03,y03,menu,,296379,394200,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-01-ai_gameplay,y03-pair-01,y03-memory,ck-2.8.4-26-y03,y03,ai_gameplay,,381289,507340,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-02-ai_gameplay,y03-pair-02,y03-memory,ck-2.8.4-26-y03,y03,ai_gameplay,,379085,506292,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-03-ai_gameplay,y03-pair-03,y03-memory,ck-2.8.4-26-y03,y03,ai_gameplay,,388962,515324,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-04-ai_gameplay,y03-pair-04,y03-memory,ck-2.8.4-26-y03,y03,ai_gameplay,,389891,516344,ok,ZEN-01,Page 1. Repeated memory series.
+y03-memory-05-ai_gameplay,y03-pair-05,y03-memory,ck-2.8.4-26-y03,y03,ai_gameplay,,381041,506084,ok,ZEN-01,Page 1. Repeated memory series.

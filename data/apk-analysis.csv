@@ -1,0 +1,3 @@
+artifact_id,package_name,version_name,version_code,build_variant,apk_kind,apk_bytes,estimated_download_bytes,min_sdk,target_sdk,abis,sha256,source_id,notes
+ck-2.8.4-26-s20fe,com.bloggernepal.carrom,2.8.4,26,,installed_split_set,37427868,,19,34,arm64-v8a,,ZEN-02,Section 2 combined size of five installed APK files with XXHDPI density split.
+ck-2.8.4-26-y03,com.bloggernepal.carrom,2.8.4,26,,installed_split_set,37419636,,19,34,arm64-v8a,,ZEN-02,Section 2 combined size of five installed APK files with XHDPI density split.

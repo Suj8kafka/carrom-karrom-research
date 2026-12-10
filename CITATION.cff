@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using its study materials or analysis code."
+title: "Carrom Karrom Research"
+type: software
+authors:
+  - given-names: Sujeet
+    family-names: Khadka
+repository-code: "https://github.com/Suj8kafka/carrom-karrom-research"
+abstract: "A designer-led HCI case study investigating lightweight mobile game design, Android compatibility, runtime resource consumption and audience demographics."
+keywords:
+  - human-computer interaction
+  - Android
+  - mobile game design
+  - carrom
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "Designing Lightweight Mobile Games for Legacy Android Devices: A First Look at Package Footprint, Runtime Overhead, Audience Demographics, and Monetisation in Carrom Karrom"
+  authors:
+    - given-names: Sujeet
+      family-names: Khadka
+  year: 2026
+  doi: "10.5281/zenodo.24742185"
+  url: "https://zenodo.org/records/24742185"

@@ -1,0 +1,3 @@
+device_id,manufacturer,model,android_version,api_level,os_build,ram_mib,memtotal_kib,soc,resolution,refresh_rate_hz,abis,source_id,notes
+s20fe,Samsung,Galaxy S20 FE (SM-G780F),13,33,,,7653588,,,,arm64-v8a,ZEN-02,Section 1.1. ABI from extracted split. XXHDPI density split. Physical resolution was unreported.
+y03,Vivo,Y03 (V2332),16,36,,,3828052,mt6768,720x1612,,arm64-v8a|armeabi-v7a|armeabi,ZEN-02,Section 1.1. 300 physical dpi and 270 dpi override.

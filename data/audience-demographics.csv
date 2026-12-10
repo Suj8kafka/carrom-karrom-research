@@ -1,0 +1,15 @@
+cohort_id,source_type,period_start,period_end,period_note,dimension,category,count,denominator,status,source_id,notes
+ga-top-countries,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,country,Bangladesh,48,89,reported,ZEN-00,Table 6. Denominator is the top seven displayed rows.
+ga-top-countries,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,country,India,27,89,reported,ZEN-00,Table 6. Denominator is the top seven displayed rows.
+ga-top-countries,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,country,Pakistan,6,89,reported,ZEN-00,Table 6. Denominator is the top seven displayed rows.
+ga-top-countries,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,country,Nepal,3,89,reported,ZEN-00,Table 6. Denominator is the top seven displayed rows.
+ga-top-countries,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,country,Germany,2,89,reported,ZEN-00,Table 6. Denominator is the top seven displayed rows.
+ga-top-countries,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,country,Indonesia,2,89,reported,ZEN-00,Table 6. Denominator is the top seven displayed rows.
+ga-top-countries,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,country,Italy,1,89,reported,ZEN-00,Table 6. Denominator is the top seven displayed rows.
+ga-top-models,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,device_model,SM-G360H (Galaxy Core Prime),8,33,reported,ZEN-00,Table 7. Denominator is the top seven displayed rows.
+ga-top-models,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,device_model,SM-T561 (Galaxy Tab E 9.6),7,33,reported,ZEN-00,Table 7. Denominator is the top seven displayed rows.
+ga-top-models,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,device_model,SM-T116NU (Galaxy Tab 3 V),5,33,reported,ZEN-00,Table 7. Denominator is the top seven displayed rows.
+ga-top-models,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,device_model,GT-I9060I (Galaxy Grand Neo Plus),4,33,reported,ZEN-00,Table 7. Denominator is the top seven displayed rows.
+ga-top-models,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,device_model,SM-J110H (Galaxy J1 Ace),4,33,reported,ZEN-00,Table 7. Denominator is the top seven displayed rows.
+ga-top-models,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,device_model,SM-G530H (Galaxy Grand Prime),3,33,reported,ZEN-00,Table 7. Denominator is the top seven displayed rows.
+ga-top-models,Google Analytics snapshot,,,Snapshot captured around 2025 per Table 2,device_model,Redmi 7,2,33,reported,ZEN-00,Table 7. Denominator is the top seven displayed rows.

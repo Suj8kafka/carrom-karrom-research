@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+*.apk
+*.aab
+*.apks
+*.jks
+*.keystore
+*.log
+/data/raw/
+/data/private/
+/results/charts/summary.json

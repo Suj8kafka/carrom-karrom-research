@@ -1,0 +1,21 @@
+trial_id,session_id,artifact_id,device_id,recorded_at_utc,startup_ms,wait_time_ms,status,source_id,notes
+s20fe-cold-01,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,693,700,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-02,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,676,682,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-03,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,678,684,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-04,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,699,706,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-05,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,695,702,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-06,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,293,300,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-07,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,711,718,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-08,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,698,704,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-09,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,680,686,ok,ZEN-01,Pages 1 and 3. COLD launch.
+s20fe-cold-10,s20fe-cold,ck-2.8.4-26-s20fe,s20fe,,698,704,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-01,y03-cold,ck-2.8.4-26-y03,y03,,985,996,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-02,y03-cold,ck-2.8.4-26-y03,y03,,584,616,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-03,y03-cold,ck-2.8.4-26-y03,y03,,580,595,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-04,y03-cold,ck-2.8.4-26-y03,y03,,564,610,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-05,y03-cold,ck-2.8.4-26-y03,y03,,580,588,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-06,y03-cold,ck-2.8.4-26-y03,y03,,846,882,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-07,y03-cold,ck-2.8.4-26-y03,y03,,984,1022,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-08,y03-cold,ck-2.8.4-26-y03,y03,,574,611,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-09,y03-cold,ck-2.8.4-26-y03,y03,,589,600,ok,ZEN-01,Pages 1 and 3. COLD launch.
+y03-cold-10,y03-cold,ck-2.8.4-26-y03,y03,,563,602,ok,ZEN-01,Pages 1 and 3. COLD launch.

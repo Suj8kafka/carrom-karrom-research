@@ -1,0 +1,36 @@
+observation_id,app_name,platform,store_url,app_version,observed_date,observed_at_utc,locale,metric,value,unit,source_id,notes
+play-01-listed_download_size,Carrom Karrom (Blogger Nepal),Google Play,,,2026-11-28,,,listed_download_size,14.20,MB,ZEN-00,Table 3. Value shown on the storefront.
+play-01-minimum_android_version,Carrom Karrom (Blogger Nepal),Google Play,,,2026-11-28,,,minimum_android_version,4.4+,Android release,ZEN-00,Table 3. Value shown on the storefront.
+play-01-download_band,Carrom Karrom (Blogger Nepal),Google Play,,,2026-11-28,,,download_band,50K+,store band,ZEN-00,Table 3. Value shown on the storefront.
+play-01-rating,Carrom Karrom (Blogger Nepal),Google Play,,,2026-11-28,,,rating,4.9,stars out of five,ZEN-00,Table 3. Value shown on the storefront.
+play-01-review_count_display,Carrom Karrom (Blogger Nepal),Google Play,,,2026-11-28,,,review_count_display,145,displayed count,ZEN-00,Table 3. Value shown on the storefront.
+play-02-listed_download_size,Carrom Lite-Board Offline (Comfun),Google Play,,,2026-11-28,,,listed_download_size,84,MB,ZEN-00,Table 3. Value shown on the storefront.
+play-02-minimum_android_version,Carrom Lite-Board Offline (Comfun),Google Play,,,2026-11-28,,,minimum_android_version,6.0+,Android release,ZEN-00,Table 3. Value shown on the storefront.
+play-02-download_band,Carrom Lite-Board Offline (Comfun),Google Play,,,2026-11-28,,,download_band,10M+,store band,ZEN-00,Table 3. Value shown on the storefront.
+play-02-rating,Carrom Lite-Board Offline (Comfun),Google Play,,,2026-11-28,,,rating,4.2,stars out of five,ZEN-00,Table 3. Value shown on the storefront.
+play-02-review_count_display,Carrom Lite-Board Offline (Comfun),Google Play,,,2026-11-28,,,review_count_display,63K,displayed count,ZEN-00,Table 3. Value shown on the storefront.
+play-03-listed_download_size,Carrom Meta-Board Disc (Comfun),Google Play,,,2026-11-28,,,listed_download_size,89,MB,ZEN-00,Table 3. Value shown on the storefront.
+play-03-minimum_android_version,Carrom Meta-Board Disc (Comfun),Google Play,,,2026-11-28,,,minimum_android_version,6.0+,Android release,ZEN-00,Table 3. Value shown on the storefront.
+play-03-download_band,Carrom Meta-Board Disc (Comfun),Google Play,,,2026-11-28,,,download_band,10M+,store band,ZEN-00,Table 3. Value shown on the storefront.
+play-03-rating,Carrom Meta-Board Disc (Comfun),Google Play,,,2026-11-28,,,rating,4.0,stars out of five,ZEN-00,Table 3. Value shown on the storefront.
+play-03-review_count_display,Carrom Meta-Board Disc (Comfun),Google Play,,,2026-11-28,,,review_count_display,118K,displayed count,ZEN-00,Table 3. Value shown on the storefront.
+play-04-listed_download_size,World of Carrom: 3D (AppOn Innovate),Google Play,,,2026-11-28,,,listed_download_size,106,MB,ZEN-00,Table 3. Value shown on the storefront.
+play-04-minimum_android_version,World of Carrom: 3D (AppOn Innovate),Google Play,,,2026-11-28,,,minimum_android_version,7.0+,Android release,ZEN-00,Table 3. Value shown on the storefront.
+play-04-download_band,World of Carrom: 3D (AppOn Innovate),Google Play,,,2026-11-28,,,download_band,50M+,store band,ZEN-00,Table 3. Value shown on the storefront.
+play-04-rating,World of Carrom: 3D (AppOn Innovate),Google Play,,,2026-11-28,,,rating,4.1,stars out of five,ZEN-00,Table 3. Value shown on the storefront.
+play-04-review_count_display,World of Carrom: 3D (AppOn Innovate),Google Play,,,2026-11-28,,,review_count_display,98K,displayed count,ZEN-00,Table 3. Value shown on the storefront.
+play-05-listed_download_size,Carrom Board: Disc Game (Boardspired),Google Play,,,2026-11-28,,,listed_download_size,117,MB,ZEN-00,Table 3. Value shown on the storefront.
+play-05-minimum_android_version,Carrom Board: Disc Game (Boardspired),Google Play,,,2026-11-28,,,minimum_android_version,7.0+,Android release,ZEN-00,Table 3. Value shown on the storefront.
+play-05-download_band,Carrom Board: Disc Game (Boardspired),Google Play,,,2026-11-28,,,download_band,100K+,store band,ZEN-00,Table 3. Value shown on the storefront.
+play-05-rating,Carrom Board: Disc Game (Boardspired),Google Play,,,2026-11-28,,,rating,3.3,stars out of five,ZEN-00,Table 3. Value shown on the storefront.
+play-05-review_count_display,Carrom Board: Disc Game (Boardspired),Google Play,,,2026-11-28,,,review_count_display,815,displayed count,ZEN-00,Table 3. Value shown on the storefront.
+play-06-listed_download_size,Carrom King (Gametion),Google Play,,,2026-11-28,,,listed_download_size,153,MB,ZEN-00,Table 3. Value shown on the storefront.
+play-06-minimum_android_version,Carrom King (Gametion),Google Play,,,2026-11-28,,,minimum_android_version,7.0+,Android release,ZEN-00,Table 3. Value shown on the storefront.
+play-06-download_band,Carrom King (Gametion),Google Play,,,2026-11-28,,,download_band,50M+,store band,ZEN-00,Table 3. Value shown on the storefront.
+play-06-rating,Carrom King (Gametion),Google Play,,,2026-11-28,,,rating,3.7,stars out of five,ZEN-00,Table 3. Value shown on the storefront.
+play-06-review_count_display,Carrom King (Gametion),Google Play,,,2026-11-28,,,review_count_display,231K,displayed count,ZEN-00,Table 3. Value shown on the storefront.
+play-07-listed_download_size,Carrom Pool: Disc Game (Miniclip.com),Google Play,,,2026-11-28,,,listed_download_size,253,MB,ZEN-00,Table 3. Value shown on the storefront.
+play-07-minimum_android_version,Carrom Pool: Disc Game (Miniclip.com),Google Play,,,2026-11-28,,,minimum_android_version,8.0+,Android release,ZEN-00,Table 3. Value shown on the storefront.
+play-07-download_band,Carrom Pool: Disc Game (Miniclip.com),Google Play,,,2026-11-28,,,download_band,500M+,store band,ZEN-00,Table 3. Value shown on the storefront.
+play-07-rating,Carrom Pool: Disc Game (Miniclip.com),Google Play,,,2026-11-28,,,rating,4.5,stars out of five,ZEN-00,Table 3. Value shown on the storefront.
+play-07-review_count_display,Carrom Pool: Disc Game (Miniclip.com),Google Play,,,2026-11-28,,,review_count_display,8.09M,displayed count,ZEN-00,Table 3. Value shown on the storefront.
