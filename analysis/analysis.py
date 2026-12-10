@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Summarize the case study's recorded measurements and approved aggregates."""
 
 import argparse

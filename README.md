@@ -30,3 +30,7 @@ The script writes a summary to `results/charts/summary.json` and generates chart
 ## Cite this repository
 
 Cite the [Zenodo preprint](https://doi.org/10.5281/zenodo.24742185) for the study. Use [`CITATION.cff`](CITATION.cff) and record the commit for any repository procedures or code you used.
+
+## License
+
+The Python analysis code is available under the [MIT License](analysis/LICENSE). The Zenodo preprint, supplements, and transcribed CSV data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [repository license notice](LICENSE) for the terms that apply to other materials.
