@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   reproduce:
-    runs-on: ubuntu-latest
+    # Python 3.13.5 is available for this runner image.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7.0.1
