@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this repository when using its study materials or analysis code."
 title: "Carrom Karrom Research"
 type: software
+version: "1.0.0"
 authors:
   - given-names: Sujeet
     family-names: Khadka
@@ -20,5 +21,6 @@ preferred-citation:
     - given-names: Sujeet
       family-names: Khadka
   year: 2026
+  version: "2.2"
   doi: "10.5281/zenodo.24742185"
   url: "https://zenodo.org/records/24742185"

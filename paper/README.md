@@ -1,6 +1,6 @@
 # Published preprint
 
-Sujeet Khadka (2026). *Designing Lightweight Mobile Games for Legacy Android Devices: A First Look at Package Footprint, Runtime Overhead, Audience Demographics, and Monetisation in Carrom Karrom*. Preprint, published on Zenodo on December 2, 2026. [DOI 10.5281/zenodo.24742185](https://doi.org/10.5281/zenodo.24742185)
+Sujeet Khadka (2026). *Designing Lightweight Mobile Games for Legacy Android Devices: A First Look at Package Footprint, Runtime Overhead, Audience Demographics, and Monetisation in Carrom Karrom*. Version 2.2, dated November 28, 2026 and deposited as a preprint on December 2, 2026. It has yet to undergo peer review. [DOI 10.5281/zenodo.24742185](https://doi.org/10.5281/zenodo.24742185)
 
 The record includes the preprint, `Carrom_Karrom_experimental_data.pdf`, and `Carrom_Karrom_Technical_Research_Supplement.pdf`. Zenodo lists Creative Commons Attribution 4.0 International for the record. [Zenodo record](https://zenodo.org/records/24742185) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 

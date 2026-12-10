@@ -1,1 +1,1 @@
-matplotlib>=3.10,<4
+matplotlib==3.11.2

@@ -1,0 +1,90 @@
+section,group,statistic,reported,tolerance,unit,source,locator,reproduced,difference,passed
+cold_start,s20fe,mean,652.1,0.005,ms,ZEN-02,"Section 4, launch statistics",652.1,0.0,True
+cold_start,s20fe,median,694,0.005,ms,ZEN-02,"Section 4, launch statistics",694.0,0.0,True
+cold_start,s20fe,sample_sd,126.65,0.005,ms,ZEN-02,"Section 4, launch statistics",126.65302558126628,0.0030255812662716153,True
+cold_start,s20fe,minimum,293,0.005,ms,ZEN-02,"Section 4, launch statistics",293.0,0.0,True
+cold_start,s20fe,maximum,711,0.005,ms,ZEN-02,"Section 4, launch statistics",711.0,0.0,True
+cold_start,s20fe,n,10,0,trials,ZEN-02,"Section 4, launch trials",10,0.0,True
+cold_start,y03,mean,684.9,0.005,ms,ZEN-02,"Section 4, launch statistics",684.9,0.0,True
+cold_start,y03,median,582,0.005,ms,ZEN-02,"Section 4, launch statistics",582.0,0.0,True
+cold_start,y03,sample_sd,179.08,0.005,ms,ZEN-02,"Section 4, launch statistics",179.0825073658632,0.0025073658631811213,True
+cold_start,y03,minimum,563,0.005,ms,ZEN-02,"Section 4, launch statistics",563.0,0.0,True
+cold_start,y03,maximum,985,0.005,ms,ZEN-02,"Section 4, launch statistics",985.0,0.0,True
+cold_start,y03,n,10,0,trials,ZEN-02,"Section 4, launch trials",10,0.0,True
+cold_wait,s20fe,mean,658.6,0.005,ms,ZEN-02,"Section 4, launch statistics",658.6,0.0,True
+cold_wait,s20fe,median,701,0.005,ms,ZEN-02,"Section 4, launch statistics",701.0,0.0,True
+cold_wait,s20fe,sample_sd,126.51,0.005,ms,ZEN-02,"Section 4, launch statistics",126.50533585584444,-0.004664144155569261,True
+cold_wait,s20fe,minimum,300,0.005,ms,ZEN-02,"Section 4, launch statistics",300.0,0.0,True
+cold_wait,s20fe,maximum,718,0.005,ms,ZEN-02,"Section 4, launch statistics",718.0,0.0,True
+cold_wait,s20fe,n,10,0,trials,ZEN-02,"Section 4, launch trials",10,0.0,True
+cold_wait,y03,mean,712.2,0.005,ms,ZEN-02,"Section 4, launch statistics",712.2,0.0,True
+cold_wait,y03,median,610.5,0.005,ms,ZEN-02,"Section 4, launch statistics",610.5,0.0,True
+cold_wait,y03,sample_sd,179.25,0.005,ms,ZEN-02,"Section 4, launch statistics",179.25326589307468,0.0032658930746833903,True
+cold_wait,y03,minimum,588,0.005,ms,ZEN-02,"Section 4, launch statistics",588.0,0.0,True
+cold_wait,y03,maximum,1022,0.005,ms,ZEN-02,"Section 4, launch statistics",1022.0,0.0,True
+cold_wait,y03,n,10,0,trials,ZEN-02,"Section 4, launch trials",10,0.0,True
+runtime_memory,s20fe/menu,mean,261.88,0.005,MiB,ZEN-02,"Section 5, PSS statistics",261.8802734375,0.00027343750002728484,True
+runtime_memory,s20fe/menu,median,258.68,0.005,MiB,ZEN-02,"Section 5, PSS statistics",258.6796875,-0.0003125000000068212,True
+runtime_memory,s20fe/menu,sample_sd,8.0,0.005,MiB,ZEN-02,"Section 5, PSS statistics",7.997145340148645,-0.0028546598513550236,True
+runtime_memory,s20fe/menu,minimum,257.53,0.005,MiB,ZEN-02,"Section 5, PSS statistics",257.5322265625,0.002226562500027285,True
+runtime_memory,s20fe/menu,maximum,276.11,0.005,MiB,ZEN-02,"Section 5, PSS statistics",276.1083984375,-0.0016015625000136424,True
+runtime_memory,s20fe/menu,n,5,0,samples,ZEN-02,"Section 5, paired trials",5,0.0,True
+runtime_memory,s20fe/ai_gameplay,mean,275.51,0.005,MiB,ZEN-02,"Section 5, PSS statistics",275.5138671875,0.0038671875000204636,True
+runtime_memory,s20fe/ai_gameplay,median,272.82,0.005,MiB,ZEN-02,"Section 5, PSS statistics",272.8203125,0.0003125000000068212,True
+runtime_memory,s20fe/ai_gameplay,sample_sd,8.2,0.005,MiB,ZEN-02,"Section 5, PSS statistics",8.196928998367161,-0.003071001632838133,True
+runtime_memory,s20fe/ai_gameplay,minimum,266.75,0.005,MiB,ZEN-02,"Section 5, PSS statistics",266.748046875,-0.001953125,True
+runtime_memory,s20fe/ai_gameplay,maximum,285.42,0.005,MiB,ZEN-02,"Section 5, PSS statistics",285.4150390625,-0.004960937500015916,True
+runtime_memory,s20fe/ai_gameplay,n,5,0,samples,ZEN-02,"Section 5, paired trials",5,0.0,True
+runtime_memory,y03/menu,mean,294.16,0.005,MiB,ZEN-02,"Section 5, PSS statistics",294.1646484375,0.0046484374999522515,True
+runtime_memory,y03/menu,median,292.53,0.005,MiB,ZEN-02,"Section 5, PSS statistics",292.533203125,0.003203125000027285,True
+runtime_memory,y03/menu,sample_sd,4.22,0.005,MiB,ZEN-02,"Section 5, PSS statistics",4.223113938052199,0.0031139380521993942,True
+runtime_memory,y03/menu,minimum,289.43,0.005,MiB,ZEN-02,"Section 5, PSS statistics",289.4326171875,0.002617187499993179,True
+runtime_memory,y03/menu,maximum,299.12,0.005,MiB,ZEN-02,"Section 5, PSS statistics",299.125,0.0049999999999954525,True
+runtime_memory,y03/menu,n,5,0,samples,ZEN-02,"Section 5, paired trials",5,0.0,True
+runtime_memory,y03/ai_gameplay,mean,375.05,0.005,MiB,ZEN-02,"Section 5, PSS statistics",375.05234375,0.002343749999965894,True
+runtime_memory,y03/ai_gameplay,median,372.35,0.005,MiB,ZEN-02,"Section 5, PSS statistics",372.3525390625,0.0025390624999772626,True
+runtime_memory,y03/ai_gameplay,sample_sd,4.87,0.005,MiB,ZEN-02,"Section 5, PSS statistics",4.872386016373673,0.002386016373672639,True
+runtime_memory,y03/ai_gameplay,minimum,370.2,0.005,MiB,ZEN-02,"Section 5, PSS statistics",370.2001953125,0.00019531250001136868,True
+runtime_memory,y03/ai_gameplay,maximum,380.75,0.005,MiB,ZEN-02,"Section 5, PSS statistics",380.7529296875,0.0029296875,True
+runtime_memory,y03/ai_gameplay,n,5,0,samples,ZEN-02,"Section 5, paired trials",5,0.0,True
+paired_memory,s20fe,mean,13.63,0.005,MiB,ZEN-02,"Section 5, paired change",13.63359375,0.003593749999998508,True
+paired_memory,s20fe,sample_sd,8.67,0.005,MiB,ZEN-02,"Section 5, paired change",8.665171859894715,-0.004828140105285428,True
+paired_memory,s20fe,percent,5.21,0.005,%,ZEN-02,"Section 5, paired change",5.206040749477747,-0.003959250522252766,True
+paired_memory,y03,mean,80.89,0.005,MiB,ZEN-02,"Section 5, paired change",80.8876953125,-0.0023046875000005684,True
+paired_memory,y03,sample_sd,1.8,0.005,MiB,ZEN-02,"Section 5, paired change",1.8035393567720615,0.0035393567720614083,True
+paired_memory,y03,percent,27.5,0.005,%,ZEN-02,"Section 5, paired change",27.49742218928999,-0.0025778107100116188,True
+apk,s20fe,combined_bytes,37427868,0,bytes,ZEN-02,"Section 2, split APK totals",37427868,0.0,True
+apk,y03,combined_bytes,37419636,0,bytes,ZEN-02,"Section 2, split APK totals",37419636,0.0,True
+competitors,listed_size,n,6,0,apps,ZEN-00,"Section 5.1, Table 3",6,0.0,True
+competitors,listed_size,minimum,84,0,MB,ZEN-00,"Section 5.1, Table 3",84.0,0.0,True
+competitors,listed_size,maximum,253,0,MB,ZEN-00,"Section 5.1, Table 3",253.0,0.0,True
+competitors,listed_size,median,111.5,0.05,MB,ZEN-00,"Section 5.1, Table 3",111.5,0.0,True
+competitors,listed_size,mean,133.7,0.05,MB,ZEN-00,"Section 5.1, Table 3",133.66666666666666,-0.03333333333333144,True
+audience,ga-top-countries/Bangladesh,count,48,0,users,ZEN-00,Table 6,48,0.0,True
+audience,ga-top-countries/Bangladesh,percent,53.9,0.05,%,ZEN-00,Table 6,53.93258426966292,0.032584269662919496,True
+audience,ga-top-countries/India,count,27,0,users,ZEN-00,Table 6,27,0.0,True
+audience,ga-top-countries/India,percent,30.3,0.05,%,ZEN-00,Table 6,30.337078651685392,0.03707865168539115,True
+audience,ga-top-countries/Pakistan,count,6,0,users,ZEN-00,Table 6,6,0.0,True
+audience,ga-top-countries/Pakistan,percent,6.7,0.05,%,ZEN-00,Table 6,6.741573033707865,0.04157303370786458,True
+audience,ga-top-countries/Nepal,count,3,0,users,ZEN-00,Table 6,3,0.0,True
+audience,ga-top-countries/Nepal,percent,3.4,0.05,%,ZEN-00,Table 6,3.3707865168539324,-0.02921348314606753,True
+audience,ga-top-countries/Germany,count,2,0,users,ZEN-00,Table 6,2,0.0,True
+audience,ga-top-countries/Germany,percent,2.2,0.05,%,ZEN-00,Table 6,2.247191011235955,0.04719101123595504,True
+audience,ga-top-countries/Indonesia,count,2,0,users,ZEN-00,Table 6,2,0.0,True
+audience,ga-top-countries/Indonesia,percent,2.2,0.05,%,ZEN-00,Table 6,2.247191011235955,0.04719101123595504,True
+audience,ga-top-countries/Italy,count,1,0,users,ZEN-00,Table 6,1,0.0,True
+audience,ga-top-countries/Italy,percent,1.1,0.05,%,ZEN-00,Table 6,1.1235955056179776,0.02359550561797752,True
+audience,ga-top-models/SM-G360H (Galaxy Core Prime),count,8,0,users,ZEN-00,Table 7,8,0.0,True
+audience,ga-top-models/SM-G360H (Galaxy Core Prime),percent,24.2,0.05,%,ZEN-00,Table 7,24.242424242424242,0.04242424242424292,True
+audience,ga-top-models/SM-T561 (Galaxy Tab E 9.6),count,7,0,users,ZEN-00,Table 7,7,0.0,True
+audience,ga-top-models/SM-T561 (Galaxy Tab E 9.6),percent,21.2,0.05,%,ZEN-00,Table 7,21.21212121212121,0.012121212121211755,True
+audience,ga-top-models/SM-T116NU (Galaxy Tab 3 V),count,5,0,users,ZEN-00,Table 7,5,0.0,True
+audience,ga-top-models/SM-T116NU (Galaxy Tab 3 V),percent,15.2,0.05,%,ZEN-00,Table 7,15.151515151515152,-0.04848484848484702,True
+audience,ga-top-models/GT-I9060I (Galaxy Grand Neo Plus),count,4,0,users,ZEN-00,Table 7,4,0.0,True
+audience,ga-top-models/GT-I9060I (Galaxy Grand Neo Plus),percent,12.1,0.05,%,ZEN-00,Table 7,12.121212121212121,0.02121212121212146,True
+audience,ga-top-models/SM-J110H (Galaxy J1 Ace),count,4,0,users,ZEN-00,Table 7,4,0.0,True
+audience,ga-top-models/SM-J110H (Galaxy J1 Ace),percent,12.1,0.05,%,ZEN-00,Table 7,12.121212121212121,0.02121212121212146,True
+audience,ga-top-models/SM-G530H (Galaxy Grand Prime),count,3,0,users,ZEN-00,Table 7,3,0.0,True
+audience,ga-top-models/SM-G530H (Galaxy Grand Prime),percent,9.1,0.05,%,ZEN-00,Table 7,9.090909090909092,-0.009090909090907928,True
+audience,ga-top-models/Redmi 7,count,2,0,users,ZEN-00,Table 7,2,0.0,True
+audience,ga-top-models/Redmi 7,percent,6.1,0.05,%,ZEN-00,Table 7,6.0606060606060606,-0.03939393939393909,True

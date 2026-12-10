@@ -1,0 +1,652 @@
+{
+  "cold_start": {
+    "metric": "startup_ms",
+    "trial_statuses": {
+      "ok": 20,
+      "excluded": 0,
+      "error": 0
+    },
+    "groups": [
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "n": 10,
+        "mean": 652.1,
+        "median": 694.0,
+        "sample_sd": 126.65302558126628,
+        "minimum": 293,
+        "maximum": 711,
+        "q1": 678.5,
+        "q3": 698.0,
+        "iqr": 19.5
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "n": 10,
+        "mean": 684.9,
+        "median": 582.0,
+        "sample_sd": 179.0825073658632,
+        "minimum": 563,
+        "maximum": 985,
+        "q1": 575.5,
+        "q3": 781.75,
+        "iqr": 206.25
+      }
+    ]
+  },
+  "cold_wait": {
+    "metric": "wait_time_ms",
+    "trial_statuses": {
+      "ok": 20,
+      "excluded": 0,
+      "error": 0
+    },
+    "groups": [
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "n": 10,
+        "mean": 658.6,
+        "median": 701.0,
+        "sample_sd": 126.50533585584444,
+        "minimum": 300,
+        "maximum": 718,
+        "q1": 684.5,
+        "q3": 704.0,
+        "iqr": 19.5
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "n": 10,
+        "mean": 712.2,
+        "median": 610.5,
+        "sample_sd": 179.25326589307468,
+        "minimum": 588,
+        "maximum": 1022,
+        "q1": 600.5,
+        "q3": 815.5,
+        "iqr": 215.0
+      }
+    ]
+  },
+  "runtime_memory": {
+    "metric": "total_pss_kib",
+    "trial_statuses": {
+      "ok": 20,
+      "excluded": 0,
+      "error": 0
+    },
+    "groups": [
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "phase": "ai_gameplay",
+        "n": 5,
+        "mean": 282126.2,
+        "median": 279368.0,
+        "sample_sd": 8393.655294327973,
+        "minimum": 273150,
+        "maximum": 292265,
+        "q1": 276232.0,
+        "q3": 289616.0,
+        "iqr": 13384.0
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "phase": "menu",
+        "n": 5,
+        "mean": 268165.4,
+        "median": 264888.0,
+        "sample_sd": 8189.0768283122125,
+        "minimum": 263713,
+        "maximum": 282735,
+        "q1": 263742.0,
+        "q3": 265749.0,
+        "iqr": 2007.0
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "phase": "ai_gameplay",
+        "n": 5,
+        "mean": 384053.6,
+        "median": 381289.0,
+        "sample_sd": 4989.323280766641,
+        "minimum": 379085,
+        "maximum": 389891,
+        "q1": 381041.0,
+        "q3": 388962.0,
+        "iqr": 7921.0
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "phase": "menu",
+        "n": 5,
+        "mean": 301224.6,
+        "median": 299554.0,
+        "sample_sd": 4324.468672565452,
+        "minimum": 296379,
+        "maximum": 306304,
+        "q1": 298649.0,
+        "q3": 305237.0,
+        "iqr": 6588.0
+      }
+    ]
+  },
+  "runtime_rss": {
+    "metric": "total_rss_kib",
+    "trial_statuses": {
+      "ok": 20,
+      "excluded": 0,
+      "error": 0
+    },
+    "groups": [
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "phase": "ai_gameplay",
+        "n": 5,
+        "mean": 474867.4,
+        "median": 471901.0,
+        "sample_sd": 6948.167441851125,
+        "minimum": 468443,
+        "maximum": 483833,
+        "q1": 469487.0,
+        "q3": 480673.0,
+        "iqr": 11186.0
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "phase": "menu",
+        "n": 5,
+        "mean": 457119.4,
+        "median": 454391.0,
+        "sample_sd": 7505.701219739565,
+        "minimum": 451457,
+        "maximum": 469941,
+        "q1": 452493.0,
+        "q3": 457315.0,
+        "iqr": 4822.0
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "phase": "ai_gameplay",
+        "n": 5,
+        "mean": 510276.8,
+        "median": 507340.0,
+        "sample_sd": 5108.0363350313,
+        "minimum": 506084,
+        "maximum": 516344,
+        "q1": 506292.0,
+        "q3": 515324.0,
+        "iqr": 9032.0
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "phase": "menu",
+        "n": 5,
+        "mean": 399221.6,
+        "median": 400372.0,
+        "sample_sd": 3387.511889278029,
+        "minimum": 394200,
+        "maximum": 403204,
+        "q1": 397844.0,
+        "q3": 400488.0,
+        "iqr": 2644.0
+      }
+    ]
+  },
+  "paired_memory": {
+    "pairs": [
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "session_id": "s20fe-memory",
+        "pair_id": "s20fe-pair-01",
+        "menu_pss_kib": 265749,
+        "gameplay_pss_kib": 273150,
+        "difference_kib": 7401,
+        "percent_change": 2.7849587392614836
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "session_id": "s20fe-memory",
+        "pair_id": "s20fe-pair-02",
+        "menu_pss_kib": 264888,
+        "gameplay_pss_kib": 276232,
+        "difference_kib": 11344,
+        "percent_change": 4.282564706592975
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "session_id": "s20fe-memory",
+        "pair_id": "s20fe-pair-03",
+        "menu_pss_kib": 263713,
+        "gameplay_pss_kib": 279368,
+        "difference_kib": 15655,
+        "percent_change": 5.936377804658853
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "session_id": "s20fe-memory",
+        "pair_id": "s20fe-pair-04",
+        "menu_pss_kib": 282735,
+        "gameplay_pss_kib": 289616,
+        "difference_kib": 6881,
+        "percent_change": 2.4337276955452984
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "session_id": "s20fe-memory",
+        "pair_id": "s20fe-pair-05",
+        "menu_pss_kib": 263742,
+        "gameplay_pss_kib": 292265,
+        "difference_kib": 28523,
+        "percent_change": 10.814735612833754
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "session_id": "y03-memory",
+        "pair_id": "y03-pair-01",
+        "menu_pss_kib": 299554,
+        "gameplay_pss_kib": 381289,
+        "difference_kib": 81735,
+        "percent_change": 27.285564539281733
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "session_id": "y03-memory",
+        "pair_id": "y03-pair-02",
+        "menu_pss_kib": 298649,
+        "gameplay_pss_kib": 379085,
+        "difference_kib": 80436,
+        "percent_change": 26.93328958074529
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "session_id": "y03-memory",
+        "pair_id": "y03-pair-03",
+        "menu_pss_kib": 306304,
+        "gameplay_pss_kib": 388962,
+        "difference_kib": 82658,
+        "percent_change": 26.985609068115338
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "session_id": "y03-memory",
+        "pair_id": "y03-pair-04",
+        "menu_pss_kib": 305237,
+        "gameplay_pss_kib": 389891,
+        "difference_kib": 84654,
+        "percent_change": 27.733859263457575
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "session_id": "y03-memory",
+        "pair_id": "y03-pair-05",
+        "menu_pss_kib": 296379,
+        "gameplay_pss_kib": 381041,
+        "difference_kib": 84662,
+        "percent_change": 28.565451668303083
+      }
+    ],
+    "groups": [
+      {
+        "artifact_id": "ck-2.8.4-26-s20fe",
+        "device_id": "s20fe",
+        "difference_kib": {
+          "n": 5,
+          "mean": 13960.8,
+          "median": 11344.0,
+          "sample_sd": 8873.135984532188,
+          "minimum": 6881,
+          "maximum": 28523,
+          "q1": 7401.0,
+          "q3": 15655.0,
+          "iqr": 8254.0
+        },
+        "percent_change_relative_to_menu_mean": 5.206040749477747,
+        "within_pair_percent_change": {
+          "n": 5,
+          "mean": 5.2504729117784725,
+          "median": 4.282564706592975,
+          "sample_sd": 3.405185199447758,
+          "minimum": 2.4337276955452984,
+          "maximum": 10.814735612833754,
+          "q1": 2.7849587392614836,
+          "q3": 5.936377804658853,
+          "iqr": 3.151419065397369
+        }
+      },
+      {
+        "artifact_id": "ck-2.8.4-26-y03",
+        "device_id": "y03",
+        "difference_kib": {
+          "n": 5,
+          "mean": 82829,
+          "median": 82658.0,
+          "sample_sd": 1846.824301334591,
+          "minimum": 80436,
+          "maximum": 84662,
+          "q1": 81735.0,
+          "q3": 84654.0,
+          "iqr": 2919.0
+        },
+        "percent_change_relative_to_menu_mean": 27.49742218928999,
+        "within_pair_percent_change": {
+          "n": 5,
+          "mean": 27.500754823980603,
+          "median": 27.285564539281733,
+          "sample_sd": 0.6748362506395555,
+          "minimum": 26.93328958074529,
+          "maximum": 28.565451668303083,
+          "q1": 26.985609068115338,
+          "q3": 27.733859263457575,
+          "iqr": 0.7482501953422371
+        }
+      }
+    ]
+  },
+  "apk_sizes": [
+    {
+      "artifact_id": "ck-2.8.4-26-s20fe",
+      "apk_kind": "installed_split_set",
+      "source_id": "ZEN-02",
+      "apk_bytes": 37427868,
+      "estimated_download_bytes": null,
+      "split_count": 5,
+      "split_total_bytes": 37427868,
+      "device_id": "s20fe"
+    },
+    {
+      "artifact_id": "ck-2.8.4-26-y03",
+      "apk_kind": "installed_split_set",
+      "source_id": "ZEN-02",
+      "apk_bytes": 37419636,
+      "estimated_download_bytes": null,
+      "split_count": 5,
+      "split_total_bytes": 37419636,
+      "device_id": "y03"
+    }
+  ],
+  "installed_storage": [
+    {
+      "device_id": "s20fe",
+      "total_mb_reported": 43.53,
+      "label_basis": "inferred",
+      "source_id": "ZEN-02",
+      "notes": "Section 3 and appendix B. The Settings screenshot does not show the device identity."
+    },
+    {
+      "device_id": "y03",
+      "total_mb_reported": 48.7,
+      "label_basis": "inferred",
+      "source_id": "ZEN-02",
+      "notes": "Section 3 and appendix B. The Settings screenshot does not show the device identity."
+    }
+  ],
+  "audience": {
+    "category_statuses": {
+      "reported": 14,
+      "suppressed": 0,
+      "unknown": 0
+    },
+    "reported_categories": [
+      {
+        "cohort_id": "ga-top-countries",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "country",
+        "category": "Bangladesh",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 48,
+        "denominator": 89,
+        "percent": 53.93
+      },
+      {
+        "cohort_id": "ga-top-countries",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "country",
+        "category": "India",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 27,
+        "denominator": 89,
+        "percent": 30.34
+      },
+      {
+        "cohort_id": "ga-top-countries",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "country",
+        "category": "Pakistan",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 6,
+        "denominator": 89,
+        "percent": 6.74
+      },
+      {
+        "cohort_id": "ga-top-countries",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "country",
+        "category": "Nepal",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 3,
+        "denominator": 89,
+        "percent": 3.37
+      },
+      {
+        "cohort_id": "ga-top-countries",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "country",
+        "category": "Germany",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 2,
+        "denominator": 89,
+        "percent": 2.25
+      },
+      {
+        "cohort_id": "ga-top-countries",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "country",
+        "category": "Indonesia",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 2,
+        "denominator": 89,
+        "percent": 2.25
+      },
+      {
+        "cohort_id": "ga-top-countries",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "country",
+        "category": "Italy",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 1,
+        "denominator": 89,
+        "percent": 1.12
+      },
+      {
+        "cohort_id": "ga-top-models",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "device_model",
+        "category": "SM-G360H (Galaxy Core Prime)",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 8,
+        "denominator": 33,
+        "percent": 24.24
+      },
+      {
+        "cohort_id": "ga-top-models",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "device_model",
+        "category": "SM-T561 (Galaxy Tab E 9.6)",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 7,
+        "denominator": 33,
+        "percent": 21.21
+      },
+      {
+        "cohort_id": "ga-top-models",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "device_model",
+        "category": "SM-T116NU (Galaxy Tab 3 V)",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 5,
+        "denominator": 33,
+        "percent": 15.15
+      },
+      {
+        "cohort_id": "ga-top-models",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "device_model",
+        "category": "GT-I9060I (Galaxy Grand Neo Plus)",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 4,
+        "denominator": 33,
+        "percent": 12.12
+      },
+      {
+        "cohort_id": "ga-top-models",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "device_model",
+        "category": "SM-J110H (Galaxy J1 Ace)",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 4,
+        "denominator": 33,
+        "percent": 12.12
+      },
+      {
+        "cohort_id": "ga-top-models",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "device_model",
+        "category": "SM-G530H (Galaxy Grand Prime)",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 3,
+        "denominator": 33,
+        "percent": 9.09
+      },
+      {
+        "cohort_id": "ga-top-models",
+        "source_type": "Google Analytics snapshot",
+        "dimension": "device_model",
+        "category": "Redmi 7",
+        "source_id": "ZEN-00",
+        "period_start": null,
+        "period_end": null,
+        "period_note": "Snapshot captured around 2025 per Table 2",
+        "count": 2,
+        "denominator": 33,
+        "percent": 6.06
+      }
+    ]
+  },
+  "storefront": [
+    {
+      "app": "Carrom Karrom (Blogger Nepal)",
+      "listed_mb": 14.2,
+      "date": "2026-11-28",
+      "study_app": true
+    },
+    {
+      "app": "Carrom Lite-Board Offline (Comfun)",
+      "listed_mb": 84.0,
+      "date": "2026-11-28",
+      "study_app": false
+    },
+    {
+      "app": "Carrom Meta-Board Disc (Comfun)",
+      "listed_mb": 89.0,
+      "date": "2026-11-28",
+      "study_app": false
+    },
+    {
+      "app": "World of Carrom: 3D (AppOn Innovate)",
+      "listed_mb": 106.0,
+      "date": "2026-11-28",
+      "study_app": false
+    },
+    {
+      "app": "Carrom Board: Disc Game (Boardspired)",
+      "listed_mb": 117.0,
+      "date": "2026-11-28",
+      "study_app": false
+    },
+    {
+      "app": "Carrom King (Gametion)",
+      "listed_mb": 153.0,
+      "date": "2026-11-28",
+      "study_app": false
+    },
+    {
+      "app": "Carrom Pool: Disc Game (Miniclip.com)",
+      "listed_mb": 253.0,
+      "date": "2026-11-28",
+      "study_app": false
+    }
+  ],
+  "competitor_download_mb": {
+    "n": 6,
+    "mean": 133.66666666666666,
+    "median": 111.5,
+    "sample_sd": 63.433955155473846,
+    "minimum": 84.0,
+    "maximum": 253.0,
+    "q1": 93.25,
+    "q3": 144.0,
+    "iqr": 50.75
+  },
+  "device_rows": 2,
+  "competitor_observations": 35
+}

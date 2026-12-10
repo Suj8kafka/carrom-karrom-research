@@ -11,4 +11,25 @@ These findings reproduce descriptive observations from the published Carrom Karr
 | Store comparison | The published Google Play snapshot lists Carrom Karrom at 14.20 MB and six competing titles at 84 to 253 MB. | [Competitor observations](../data/competitor-analysis.csv), ZEN-00 Table 3 | Listings observed November 28, 2026 | Storefront size and download bands can vary by context. |
 | Audience | The top seven displayed country rows sum to 89 users. The top seven displayed device models sum to 33, including 31 attributed to Samsung models released in 2014 or 2015. | [Audience aggregates](../data/audience-demographics.csv), ZEN-00 Tables 6 and 7 | Two truncated dashboard breakdowns | Each share uses its own displayed-row denominator. |
 
-The [launch chart](charts/cold-start.png) and [memory chart](charts/memory-usage.png) show group medians with sample sizes. Recreate them by running `python analysis/analysis.py` from the repository root.
+## Statistical conventions and checks
+
+The launch and memory summaries report sample count, mean, median, sample standard deviation with denominator n − 1, range, first and third quartiles, and interquartile range. Quartiles use inclusive linear interpolation at rank `(n − 1) × p` on zero-indexed ordered values. The preprint does not report quartiles, so these are additional descriptive estimates. All 20 successful cold launches are included, including the 293 ms Samsung observation. `TotalTime` and `WaitTime` each have their own summary. `TotalTime` describes Android's reported activity launch and is distinct from fully interactive startup.
+
+Memory changes use gameplay minus menu within the same device, session, build, and trial pair. Each sample's PSS and RSS are reported in KiB in the data and the machine-readable summaries. Charts convert PSS to MiB by dividing by 1,024. The published relative change is 100 × mean paired difference ÷ mean paired menu PSS. The JSON also gives the distribution of within-pair percentage changes with each pair's own menu PSS as the denominator.
+
+Each [registered claim](../data/published-claims.csv) declares an absolute tolerance in the stated unit. Counts and exact integer totals use zero. Rounded values use half a unit in the last reported decimal place, such as 0.005 MiB for two decimals or 0.05 percentage points for one decimal, with a numerical allowance of 10⁻⁹. All 89 checks matched. See [numerical comparisons](charts/claim-checks.csv) and the [reproduction summary](charts/summary.md). Interpretive and source discrepancies are recorded in the [audit](../REPOSITORY_AUDIT.md).
+
+## Figures
+
+| Figure | PNG | SVG |
+| --- | --- | --- |
+| Cold activity launches with individual observations | [PNG](charts/cold-start.png) | [SVG](charts/cold-start.svg) |
+| Menu to AI gameplay paired PSS | [PNG](charts/memory-pairs.png) | [SVG](charts/memory-pairs.svg) |
+| Runtime PSS by device and state | [PNG](charts/memory-usage.png) | [SVG](charts/memory-usage.svg) |
+| Within-trial change in PSS | [PNG](charts/memory-change.png) | [SVG](charts/memory-change.svg) |
+| Extracted split APK footprint and installed storage | [PNG](charts/package-storage.png) | [SVG](charts/package-storage.svg) |
+| Historical Play storefront download sizes | [PNG](charts/storefront-downloads.png) | [SVG](charts/storefront-downloads.svg) |
+| Historical audience countries, displayed rows | [PNG](charts/audience-country.png) | [SVG](charts/audience-country.svg) |
+| Historical audience device models, displayed rows | [PNG](charts/audience-device.png) | [SVG](charts/audience-device.svg) |
+
+Run `python analysis/analysis.py` to regenerate the figures. Installed storage values come from Settings screenshots with inferred device labels. Audience bars describe the displayed rows in historical snapshots.

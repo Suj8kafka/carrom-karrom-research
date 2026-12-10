@@ -14,4 +14,4 @@ Thumbs.db
 *.log
 /data/raw/
 /data/private/
-/results/charts/summary.json
+/reproduction-output/
